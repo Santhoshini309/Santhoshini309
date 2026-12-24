@@ -121,3 +121,25 @@ Recreated popular website interfaces to improve frontend development skills.
 - Focused on managing student information and database operations.
 
 **Technologies:** Java, JDBC, Servlets, JSP, MySQL.
+
+
+
+---
+
+## 💼 Experience
+
+### 1. Full Stack Development Intern – CodeAlpha
+**February 2025 – May 2025 | Remote (Virtual)**
+
+- Developed responsive web applications using HTML, CSS, and JavaScript.
+- Worked with SQL databases and implemented CRUD operations.
+- Integrated frontend interfaces with backend functionality.
+- Performed debugging and version control using Git and GitHub.
+
+### 2. Java Full Stack Developer Trainee – JSpiders
+**June 2026 – Present | Hyderabad, India**
+
+- Undergoing training in Core Java and Object-Oriented Programming.
+- Learning JDBC, Servlets, JSP, Hibernate, and JPA.
+- Developing knowledge of Spring and Spring Boot.
+- Practicing backend development and database integration.
