@@ -4,9 +4,6 @@
 
 <h1 align="center">Hi 👋, I'm Santhoshini Poladi</h1>
 
-
-<h1 align="center">Hi 👋, I'm Santhoshini Poladi</h1>
-
 <h3 align="center">Aspiring Java Full Stack Developer | Java | Spring Boot | React | SQL</h3>
 
 <p align="center">   Computer Science and Engineering Graduate | Data Science </p>
