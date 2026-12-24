@@ -143,3 +143,18 @@ Recreated popular website interfaces to improve frontend development skills.
 - Learning JDBC, Servlets, JSP, Hibernate, and JPA.
 - Developing knowledge of Spring and Spring Boot.
 - Practicing backend development and database integration.
+
+
+---
+
+## 🎓 Education
+
+### B.Tech – Computer Science and Engineering (Data Science)
+**Malla Reddy College of Engineering**  
+2022 – 2026 | CGPA: 8.7
+
+### Intermediate – Telangana State Board of Intermediate Education
+**2020 – 2022 | Percentage: 98.9%**
+
+### SSC – Telangana State Board of Secondary Education
+**2020 | CGPA: 10.0**
