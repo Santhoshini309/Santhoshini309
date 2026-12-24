@@ -69,3 +69,55 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 - Database Management Systems
 - SDLC and Agile Methodology
 - Manual Testing
+
+
+---
+
+## 🚀 Projects
+
+### 🤖 Machine Learning & Data Science Projects
+
+**1. Drone Detection Using Sound and Machine Learning**
+- Developed an audio-based system to detect drones using machine learning.
+- Extracted audio features using MFCC.
+- Implemented CNN, SVM, and MLP models.
+- Developed a Flask-based application.
+
+**Technologies:** Python, Librosa, MFCC, CNN, SVM, MLP, Flask.
+
+**2. Fake Image Identification**
+- Developed a system to identify fake and authentic images.
+- Used Local Binary Patterns (LBP) for feature extraction.
+- Implemented CNN-based image classification.
+- Developed a web application using FastAPI.
+
+**Technologies:** Python, CNN, LBP, FastAPI, MySQL, HTML, CSS, JavaScript.
+
+**3. Customer Segmentation Using Machine Learning**
+- Applied K-Means clustering to group customers.
+- Performed data preprocessing and exploratory data analysis.
+- Visualized customer segments and patterns.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn.
+
+### 🌐 Web Development Projects
+
+Recreated popular website interfaces to improve frontend development skills.
+
+- Spotify Webpage Clone
+- cdnjs Webpage Clone
+- Facebook Webpage Clone
+- Magicpin Webpage Clone
+- NPM Webpage Clone
+- Rapido Webpage Clone
+- Ray Romano Contracting Website Recreation
+
+**Technologies:** HTML5, CSS3, JavaScript.
+
+### ☕ Java Development Projects
+
+**Student Management System**
+- Developed a student management application using Advanced Java.
+- Focused on managing student information and database operations.
+
+**Technologies:** Java, JDBC, Servlets, JSP, MySQL.
