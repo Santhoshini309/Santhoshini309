@@ -16,3 +16,56 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 - 🤖 Experienced in developing Machine Learning and Data Science projects.
 - 🏆 3rd Place – Hack and Win 24-Hour Hackathon (2025).
 - 📍 Hyderabad, Telangana, India.
+
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=spring" />
+</p>
+
+### Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+### Machine Learning & Data Science
+
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- CNN
+- SVM
+- K-Means Clustering
+
+### Core Concepts
+
+- Object-Oriented Programming (OOP)
+- JDBC
+- Servlets and JSP
+- Hibernate and JPA
+- Spring and Spring Boot
+- REST APIs
+- Database Management Systems
+- SDLC and Agile Methodology
+- Manual Testing
