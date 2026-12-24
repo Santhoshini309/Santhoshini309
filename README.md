@@ -175,3 +175,27 @@ Recreated popular website interfaces to improve frontend development skills.
 - Data Science Certification – Infosys Springboard
 - Artificial Intelligence – Deloitte
 - Career Edge – Young Professional – TCS iON
+
+
+
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/santhoshini-poladi/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  <a href="mailto:santhoshinipoladi309@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+  <a href="https://github.com/Santhoshini309" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+</p>
+
+- **Email:** santhoshinipoladi309@gmail.com
+- **LinkedIn:** [Santhoshini Poladi](https://www.linkedin.com/in/santhoshini-poladi/)
+- **GitHub:** [Santhoshini309](https://github.com/Santhoshini309)
+- **Location:** Hyderabad, Telangana, India
