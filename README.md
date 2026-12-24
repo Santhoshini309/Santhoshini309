@@ -158,3 +158,20 @@ Recreated popular website interfaces to improve frontend development skills.
 
 ### SSC – Telangana State Board of Secondary Education
 **2020 | CGPA: 10.0**
+
+
+
+
+---
+
+## 🏆 Achievements
+
+- **3rd Place – Hack and Win 24-Hour Hackathon (2025)**
+  - Developed a Machine Learning-based Network Intrusion Detection System (NIDS).
+
+## 📜 Certifications
+
+- Java Programming – Coursera
+- Data Science Certification – Infosys Springboard
+- Artificial Intelligence – Deloitte
+- Career Edge – Young Professional – TCS iON
