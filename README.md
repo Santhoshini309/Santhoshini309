@@ -6,7 +6,9 @@
 
 <h3 align="center">Aspiring Java Full Stack Developer | Java | Spring Boot | React | SQL</h3>
 
-<p align="center">   Computer Science and Engineering Graduate | Data Science </p>
+<p align="center">
+  Computer Science and Engineering Graduate | Data Science
+</p>
 
 ---
 
@@ -21,32 +23,36 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 - 🏆 3rd Place – Hack and Win 24-Hour Hackathon (2025).
 - 📍 Hyderabad, Telangana, India.
 
-
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,js" />
 </p>
 
 ### Frontend Development
+
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,react" />
 </p>
 
 ### Backend Development
+
 <p>
-  <img src="https://skillicons.dev/icons?i=spring" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
 </p>
 
 ### Database
+
 <p>
   <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
 ### Tools & Platforms
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
@@ -61,6 +67,8 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 - CNN
 - SVM
 - K-Means Clustering
+- LBP
+- ELM
 
 ### Core Concepts
 
@@ -74,7 +82,6 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 - SDLC and Agile Methodology
 - Manual Testing
 
-
 ---
 
 ## 🚀 Projects
@@ -82,57 +89,91 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 ### 🤖 Machine Learning & Data Science Projects
 
 **1. Drone Detection Using Sound and Machine Learning**
+
 - Developed an audio-based system to detect drones using machine learning.
 - Extracted audio features using MFCC.
 - Implemented CNN, SVM, and MLP models.
-- Developed a Flask-based application.
+- Developed a Flask-based application for real-time audio detection.
 
 **Technologies:** Python, Librosa, MFCC, CNN, SVM, MLP, Flask.
 
 **2. Fake Image Identification**
+
 - Developed a system to identify fake and authentic images.
 - Used Local Binary Patterns (LBP) for feature extraction.
-- Implemented CNN-based image classification.
-- Developed a web application using FastAPI.
+- Implemented CNN and Extreme Learning Machine (ELM) models.
+- Developed a desktop application using Tkinter.
 
-**Technologies:** Python, CNN, LBP, FastAPI, MySQL, HTML, CSS, JavaScript.
+**Technologies:** Python, CNN, LBP, ELM, Tkinter.
 
 **3. Customer Segmentation Using Machine Learning**
+
 - Applied K-Means clustering to group customers.
 - Performed data preprocessing and exploratory data analysis.
+- Implemented RFM analysis for customer segmentation.
 - Visualized customer segments and patterns.
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn.
 
 ### 🌐 Web Development Projects
 
-Recreated popular website interfaces to improve frontend development skills.
+**4. Web Development Projects – Website Recreations**
 
-- Spotify Webpage Clone
-- cdnjs Webpage Clone
-- Facebook Webpage Clone
-- Magicpin Webpage Clone
-- NPM Webpage Clone
-- Rapido Webpage Clone
+- Created frontend recreations of popular website interfaces.
+- Developed seven website projects using HTML, CSS, and JavaScript.
+- Practiced frontend development, webpage layouts, and styling.
+
+**Projects Included:**
+
+- Spotify Website Recreation
+- Facebook Website Recreation
+- cdnjs Website Recreation
+- NPM Website Recreation
+- Magicpin Website Recreation
+- Rapido Website Recreation
 - Ray Romano Contracting Website Recreation
 
 **Technologies:** HTML5, CSS3, JavaScript.
 
+**GitHub Repository:** [Web-Development-Projects](https://github.com/Santhoshini309/Web-Development-Projects)
+
+### 💻 Application Development Projects
+
+**5. Project Management Tool**
+
+- Developed a web-based project management application.
+- Implemented task management and project organization features.
+- Created an interactive user interface.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+**GitHub Repository:** [Project-Management-Tool](https://github.com/Santhoshini309/Project-Management-Tool)
+
+**6. Simple E-commerce Store**
+
+- Developed a basic e-commerce web application.
+- Implemented product browsing and shopping cart functionality.
+- Used Node.js and Express.js for backend development.
+
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js.
+
+**GitHub Repository:** [Simple-Ecommerce-Store](https://github.com/Santhoshini309/Simple-Ecommerce-Store)
+
 ### ☕ Java Development Projects
 
-**Student Management System**
+**7. Student Management System**
+
 - Developed a student management application using Advanced Java.
 - Focused on managing student information and database operations.
 
 **Technologies:** Java, JDBC, Servlets, JSP, MySQL.
-
-
 
 ---
 
 ## 💼 Experience
 
 ### 1. Full Stack Development Intern – CodeAlpha
+
 **February 2025 – May 2025 | Remote (Virtual)**
 
 - Developed responsive web applications using HTML, CSS, and JavaScript.
@@ -141,6 +182,7 @@ Recreated popular website interfaces to improve frontend development skills.
 - Performed debugging and version control using Git and GitHub.
 
 ### 2. Java Full Stack Developer Trainee – JSpiders
+
 **June 2026 – Present | Hyderabad, India**
 
 - Undergoing training in Core Java and Object-Oriented Programming.
@@ -148,23 +190,22 @@ Recreated popular website interfaces to improve frontend development skills.
 - Developing knowledge of Spring and Spring Boot.
 - Practicing backend development and database integration.
 
-
 ---
 
 ## 🎓 Education
 
 ### B.Tech – Computer Science and Engineering (Data Science)
+
 **Malla Reddy College of Engineering**  
 2022 – 2026 | CGPA: 8.7
 
 ### Intermediate – Telangana State Board of Intermediate Education
+
 **2020 – 2022 | Percentage: 98.9%**
 
 ### SSC – Telangana State Board of Secondary Education
+
 **2020 | CGPA: 10.0**
-
-
-
 
 ---
 
@@ -179,9 +220,6 @@ Recreated popular website interfaces to improve frontend development skills.
 - Data Science Certification – Infosys Springboard
 - Artificial Intelligence – Deloitte
 - Career Edge – Young Professional – TCS iON
-
-
-
 
 ---
 
