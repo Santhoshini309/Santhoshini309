@@ -97,6 +97,8 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 
 **Technologies:** Python, Librosa, MFCC, CNN, SVM, MLP, Flask.
 
+**GitHub Repository:** [Drone-Detection-Using-Sound-ML](https://github.com/Santhoshini309/Drone-Detection-Using-Sound-ML)
+
 **2. Fake Image Identification**
 
 - Developed a system to identify fake and authentic images.
@@ -106,6 +108,8 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 
 **Technologies:** Python, CNN, LBP, ELM, Tkinter.
 
+**GitHub Repository:** [Fake-Image-Identification](https://github.com/Santhoshini309/Fake-Image-Identification)
+
 **3. Customer Segmentation Using Machine Learning**
 
 - Applied K-Means clustering to group customers.
@@ -114,6 +118,8 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 - Visualized customer segments and patterns.
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn.
+
+**GitHub Repository:** [Customer-Segmentation-Using-ML](https://github.com/Santhoshini309/Customer-Segmentation-Using-ML)
 
 ### 🌐 Web Development Projects
 
@@ -163,10 +169,37 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 
 **7. Student Management System**
 
-- Developed a student management application using Advanced Java.
-- Focused on managing student information and database operations.
+- Developed a student management application using Java Servlets.
+- Implemented student record management operations.
+- Used JDBC for database connectivity.
+- Developed HTML pages for user interaction.
 
-**Technologies:** Java, JDBC, Servlets, JSP, MySQL.
+**Technologies:** Java, JDBC, Servlets, HTML, MySQL, Apache Tomcat.
+
+**GitHub Repository:** [Student-Management-System](https://github.com/Santhoshini309/Student-Management-System)
+
+**8. Java Full Stack Practicals**
+
+- Organized Java Full Stack practical programs into separate categories.
+- Practiced JDBC database connectivity and operations.
+- Implemented Servlet and JSP applications.
+- Explored Hibernate entity relationships and mappings.
+- Practiced Spring Framework configuration and dependency injection.
+- Included Java Design Pattern practicals.
+
+**Topics Covered:**
+
+- JDBC
+- Servlets
+- JSP
+- Hibernate
+- JPA
+- Spring Framework
+- Design Patterns
+
+**Technologies:** Java, JDBC, Servlets, JSP, Hibernate, JPA, Spring, MySQL.
+
+**GitHub Repository:** [Java-Full-Stack-Practicals](https://github.com/Santhoshini309/Java-Full-Stack-Practicals)
 
 ---
 
@@ -241,3 +274,5 @@ I am a Computer Science graduate specializing in Data Science, passionate about 
 - **LinkedIn:** [Santhoshini Poladi](https://www.linkedin.com/in/santhoshini-poladi/)
 - **GitHub:** [Santhoshini309](https://github.com/Santhoshini309)
 - **Location:** Hyderabad, Telangana, India
+
+---
